@@ -1,13 +1,13 @@
 {
-"generated":"2026-11-29T02:15:33Z",
-"runs":389,
+"generated":"2026-11-29T10:34:31Z",
+"runs":390,
 "added":{
 "articles":1,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":5958,
+"articles":5959,
 "videos":371,
 "discussion":1500
 },
@@ -16,41 +16,41 @@
 "id":"gnews-name",
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":100,
+"error":null
 },
 {
 "id":"gnews-duxbury",
 "label":"Google News: Clancy Duxbury",
 "kind":"gnews",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":36,
+"error":null
 },
 {
 "id":"gnews-trial",
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":8,
+"error":null
 },
 {
 "id":"gnews-postpartum",
 "label":"Google News: Clancy postpartum",
 "kind":"gnews",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":56,
+"error":null
 },
 {
 "id":"gnews-sjc",
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":11,
+"error":null
 },
 {
 "id":"bing-name",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-17T09:27:50Z",
-"added":5,
-"failed_sources":2
-},
 {
 "at":"2026-10-17T13:47:25Z",
 "added":5,
@@ -997,6 +992,11 @@
 "at":"2026-11-29T02:15:33Z",
 "added":1,
 "failed_sources":8
+},
+{
+"at":"2026-11-29T10:34:31Z",
+"added":1,
+"failed_sources":3
 }
 ]
 }
