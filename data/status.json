@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-01T02:25:11Z",
-"runs":394,
+"generated":"2026-12-01T21:22:49Z",
+"runs":395,
 "added":{
-"articles":3,
-"videos":1,
+"articles":7,
+"videos":0,
 "discussion":0
 },
 "totals":{
-"articles":5967,
+"articles":5974,
 "videos":372,
 "discussion":1500
 },
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":91,
+"items":100,
 "error":null
 },
 {
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":8,
+"items":33,
 "error":null
 },
 {
@@ -41,7 +41,7 @@
 "label":"Google News: Clancy postpartum",
 "kind":"gnews",
 "ok":true,
-"items":97,
+"items":55,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":53,
+"items":52,
 "error":null
 },
 {
@@ -57,7 +57,7 @@
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
 "ok":true,
-"items":12,
+"items":11,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-18T01:09:15Z",
-"added":7,
-"failed_sources":3
-},
 {
 "at":"2026-10-18T06:01:33Z",
 "added":4,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-01T02:25:11Z",
 "added":4,
+"failed_sources":3
+},
+{
+"at":"2026-12-01T21:22:49Z",
+"added":7,
 "failed_sources":3
 }
 ]
