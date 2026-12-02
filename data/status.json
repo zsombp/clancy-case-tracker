@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-01T21:22:49Z",
-"runs":395,
+"generated":"2026-12-02T17:30:47Z",
+"runs":396,
 "added":{
 "articles":7,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":5974,
+"articles":5981,
 "videos":372,
 "discussion":1500
 },
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":100,
+"items":89,
 "error":null
 },
 {
@@ -41,7 +41,7 @@
 "label":"Google News: Clancy postpartum",
 "kind":"gnews",
 "ok":true,
-"items":55,
+"items":59,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":52,
+"items":51,
 "error":null
 },
 {
@@ -57,7 +57,7 @@
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
 "ok":true,
-"items":11,
+"items":12,
 "error":null
 },
 {
@@ -105,7 +105,7 @@
 "label":"YouTube: Court TV",
 "kind":"youtube",
 "ok":true,
-"items":1,
+"items":0,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-18T06:01:33Z",
-"added":4,
-"failed_sources":11
-},
 {
 "at":"2026-10-18T11:16:56Z",
 "added":3,
@@ -995,6 +990,11 @@
 },
 {
 "at":"2026-12-01T21:22:49Z",
+"added":7,
+"failed_sources":3
+},
+{
+"at":"2026-12-02T17:30:47Z",
 "added":7,
 "failed_sources":3
 }
