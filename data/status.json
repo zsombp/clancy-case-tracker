@@ -1,14 +1,14 @@
 {
-"generated":"2026-12-04T19:45:27Z",
-"runs":399,
+"generated":"2026-12-05T02:29:44Z",
+"runs":400,
 "added":{
-"articles":15,
+"articles":18,
 "videos":1,
 "discussion":0
 },
 "totals":{
-"articles":6019,
-"videos":375,
+"articles":6037,
+"videos":376,
 "discussion":1500
 },
 "sources":[
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":96,
+"items":92,
 "error":null
 },
 {
@@ -25,7 +25,7 @@
 "label":"Google News: Clancy Duxbury",
 "kind":"gnews",
 "ok":true,
-"items":34,
+"items":99,
 "error":null
 },
 {
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":7,
+"items":33,
 "error":null
 },
 {
@@ -41,7 +41,7 @@
 "label":"Google News: Clancy postpartum",
 "kind":"gnews",
 "ok":true,
-"items":55,
+"items":97,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":9,
+"items":49,
 "error":null
 },
 {
@@ -57,7 +57,7 @@
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
 "ok":true,
-"items":2,
+"items":12,
 "error":null
 },
 {
@@ -65,7 +65,7 @@
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
 "ok":true,
-"items":9,
+"items":10,
 "error":null
 },
 {
@@ -73,7 +73,7 @@
 "label":"YouTube: WCVB",
 "kind":"youtube",
 "ok":true,
-"items":1,
+"items":0,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-18T20:51:14Z",
-"added":7,
-"failed_sources":1
-},
 {
 "at":"2026-10-18T23:19:00Z",
 "added":3,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-04T19:45:27Z",
 "added":16,
+"failed_sources":3
+},
+{
+"at":"2026-12-05T02:29:44Z",
+"added":19,
 "failed_sources":3
 }
 ]
