@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-05T02:29:44Z",
-"runs":400,
+"generated":"2026-12-05T12:08:43Z",
+"runs":401,
 "added":{
-"articles":18,
-"videos":1,
+"articles":3,
+"videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6037,
+"articles":6040,
 "videos":376,
 "discussion":1500
 },
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":33,
+"items":35,
 "error":null
 },
 {
@@ -56,9 +56,9 @@
 "id":"bing-name",
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
-"ok":true,
-"items":12,
-"error":null
+"ok":false,
+"items":0,
+"error":"not well-formed (invalid token): line 1, column 41"
 },
 {
 "id":"bing-duxbury",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-18T23:19:00Z",
-"added":3,
-"failed_sources":2
-},
 {
 "at":"2026-10-19T04:51:28Z",
 "added":3,
@@ -997,6 +992,11 @@
 "at":"2026-12-05T02:29:44Z",
 "added":19,
 "failed_sources":3
+},
+{
+"at":"2026-12-05T12:08:43Z",
+"added":3,
+"failed_sources":4
 }
 ]
 }
