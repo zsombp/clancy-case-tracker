@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-07T02:37:58Z",
-"runs":406,
+"generated":"2026-12-07T13:42:45Z",
+"runs":407,
 "added":{
-"articles":1,
+"articles":4,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6051,
+"articles":6055,
 "videos":376,
 "discussion":1500
 },
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":45,
+"items":46,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-20T07:41:02Z",
-"added":2,
-"failed_sources":1
-},
 {
 "at":"2026-10-20T13:36:55Z",
 "added":2,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-07T02:37:58Z",
 "added":1,
+"failed_sources":3
+},
+{
+"at":"2026-12-07T13:42:45Z",
+"added":4,
 "failed_sources":3
 }
 ]
