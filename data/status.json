@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-09T14:59:45Z",
-"runs":411,
+"generated":"2026-12-10T05:45:36Z",
+"runs":412,
 "added":{
-"articles":1,
+"articles":4,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6066,
+"articles":6070,
 "videos":376,
 "discussion":1500
 },
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":100,
+"items":99,
 "error":null
 },
 {
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":32,
+"items":30,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-21T07:45:02Z",
-"added":6,
-"failed_sources":4
-},
 {
 "at":"2026-10-21T13:53:01Z",
 "added":14,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-09T14:59:45Z",
 "added":1,
+"failed_sources":3
+},
+{
+"at":"2026-12-10T05:45:36Z",
+"added":4,
 "failed_sources":3
 }
 ]
