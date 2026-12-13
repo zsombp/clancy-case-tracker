@@ -1,14 +1,14 @@
 {
-"generated":"2026-12-12T22:22:33Z",
-"runs":416,
+"generated":"2026-12-13T10:01:58Z",
+"runs":417,
 "added":{
-"articles":14,
-"videos":0,
+"articles":3,
+"videos":1,
 "discussion":0
 },
 "totals":{
-"articles":6100,
-"videos":376,
+"articles":6103,
+"videos":377,
 "discussion":1500
 },
 "sources":[
@@ -41,7 +41,7 @@
 "label":"Google News: Clancy postpartum",
 "kind":"gnews",
 "ok":true,
-"items":98,
+"items":97,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":43,
+"items":46,
 "error":null
 },
 {
@@ -73,7 +73,7 @@
 "label":"YouTube: WCVB",
 "kind":"youtube",
 "ok":true,
-"items":0,
+"items":1,
 "error":null
 },
 {
@@ -138,7 +138,7 @@
 "kind":"reddit",
 "ok":false,
 "items":0,
-"error":"fetch failed: HTTP Error 404: Not Found"
+"error":"fetch failed: HTTP Error 429: Too Many Requests"
 },
 {
 "id":"reddit-sub1",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-22T07:40:39Z",
-"added":17,
-"failed_sources":2
-},
 {
 "at":"2026-10-22T13:51:39Z",
 "added":21,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-12T22:22:33Z",
 "added":14,
+"failed_sources":3
+},
+{
+"at":"2026-12-13T10:01:58Z",
+"added":4,
 "failed_sources":3
 }
 ]
