@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-13T10:01:58Z",
-"runs":417,
+"generated":"2026-12-14T01:59:14Z",
+"runs":418,
 "added":{
 "articles":3,
-"videos":1,
+"videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6103,
+"articles":6106,
 "videos":377,
 "discussion":1500
 },
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":99,
+"items":98,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":46,
+"items":44,
 "error":null
 },
 {
@@ -73,7 +73,7 @@
 "label":"YouTube: WCVB",
 "kind":"youtube",
 "ok":true,
-"items":1,
+"items":0,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-22T13:51:39Z",
-"added":21,
-"failed_sources":2
-},
 {
 "at":"2026-10-22T18:35:51Z",
 "added":22,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-13T10:01:58Z",
 "added":4,
+"failed_sources":3
+},
+{
+"at":"2026-12-14T01:59:14Z",
+"added":3,
 "failed_sources":3
 }
 ]
