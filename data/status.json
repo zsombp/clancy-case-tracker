@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-14T17:35:43Z",
-"runs":419,
+"generated":"2026-12-15T14:04:09Z",
+"runs":420,
 "added":{
 "articles":8,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6114,
+"articles":6122,
 "videos":377,
 "discussion":1500
 },
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":34,
+"items":31,
 "error":null
 },
 {
@@ -154,15 +154,10 @@
 "kind":"reddit",
 "ok":false,
 "items":0,
-"error":"fetch failed: HTTP Error 429: Too Many Requests"
+"error":"fetch failed: HTTP Error 404: Not Found"
 }
 ],
 "history":[
-{
-"at":"2026-10-22T22:24:32Z",
-"added":6,
-"failed_sources":2
-},
 {
 "at":"2026-10-23T01:36:40Z",
 "added":3,
@@ -995,6 +990,11 @@
 },
 {
 "at":"2026-12-14T17:35:43Z",
+"added":8,
+"failed_sources":3
+},
+{
+"at":"2026-12-15T14:04:09Z",
 "added":8,
 "failed_sources":3
 }
