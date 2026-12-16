@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-15T14:04:09Z",
-"runs":420,
+"generated":"2026-12-16T07:01:45Z",
+"runs":421,
 "added":{
-"articles":8,
+"articles":3,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6122,
+"articles":6125,
 "videos":377,
 "discussion":1500
 },
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":98,
+"items":99,
 "error":null
 },
 {
@@ -25,7 +25,7 @@
 "label":"Google News: Clancy Duxbury",
 "kind":"gnews",
 "ok":true,
-"items":98,
+"items":99,
 "error":null
 },
 {
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":31,
+"items":34,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":45,
+"items":44,
 "error":null
 },
 {
@@ -72,25 +72,25 @@
 "id":"yt-wcvb",
 "label":"YouTube: WCVB",
 "kind":"youtube",
-"ok":true,
+"ok":false,
 "items":0,
-"error":null
+"error":"fetch failed: HTTP Error 503: Service Unavailable"
 },
 {
 "id":"yt-cbsboston",
 "label":"YouTube: CBS Boston / WBZ",
 "kind":"youtube",
-"ok":true,
+"ok":false,
 "items":0,
-"error":null
+"error":"fetch failed: HTTP Error 503: Service Unavailable"
 },
 {
 "id":"yt-nbc10",
 "label":"YouTube: NBC10 Boston",
 "kind":"youtube",
-"ok":true,
+"ok":false,
 "items":0,
-"error":null
+"error":"fetch failed: HTTP Error 503: Service Unavailable"
 },
 {
 "id":"yt-boston25",
@@ -104,25 +104,25 @@
 "id":"yt-courttv",
 "label":"YouTube: Court TV",
 "kind":"youtube",
-"ok":true,
+"ok":false,
 "items":0,
-"error":null
+"error":"fetch failed: HTTP Error 503: Service Unavailable"
 },
 {
 "id":"yt-lawcrime",
 "label":"YouTube: Law&Crime",
 "kind":"youtube",
-"ok":true,
+"ok":false,
 "items":0,
-"error":null
+"error":"fetch failed: HTTP Error 503: Service Unavailable"
 },
 {
 "id":"yt-wbur",
 "label":"YouTube: WBUR",
 "kind":"youtube",
-"ok":true,
+"ok":false,
 "items":0,
-"error":null
+"error":"fetch failed: HTTP Error 503: Service Unavailable"
 },
 {
 "id":"yt-nbcnews",
@@ -154,15 +154,10 @@
 "kind":"reddit",
 "ok":false,
 "items":0,
-"error":"fetch failed: HTTP Error 404: Not Found"
+"error":"fetch failed: HTTP Error 429: Too Many Requests"
 }
 ],
 "history":[
-{
-"at":"2026-10-23T01:36:40Z",
-"added":3,
-"failed_sources":9
-},
 {
 "at":"2026-10-23T07:38:05Z",
 "added":5,
@@ -997,6 +992,11 @@
 "at":"2026-12-15T14:04:09Z",
 "added":8,
 "failed_sources":3
+},
+{
+"at":"2026-12-16T07:01:45Z",
+"added":3,
+"failed_sources":9
 }
 ]
 }
