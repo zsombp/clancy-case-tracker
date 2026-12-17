@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-17T13:20:23Z",
-"runs":425,
+"generated":"2026-12-17T19:05:23Z",
+"runs":426,
 "added":{
-"articles":1,
-"videos":2,
+"articles":2,
+"videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6135,
+"articles":6137,
 "videos":379,
 "discussion":1500
 },
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":37,
+"items":36,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":46,
+"items":45,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-24T00:51:05Z",
-"added":4,
-"failed_sources":8
-},
 {
 "at":"2026-10-24T06:00:03Z",
 "added":2,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-17T13:20:23Z",
 "added":3,
+"failed_sources":3
+},
+{
+"at":"2026-12-17T19:05:23Z",
+"added":2,
 "failed_sources":3
 }
 ]
