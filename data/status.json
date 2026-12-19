@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-19T13:20:20Z",
-"runs":434,
+"generated":"2026-12-19T18:31:16Z",
+"runs":435,
 "added":{
-"articles":0,
+"articles":4,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6175,
+"articles":6179,
 "videos":380,
 "discussion":1500
 },
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":36,
+"items":35,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":45,
+"items":46,
 "error":null
 },
 {
@@ -105,7 +105,7 @@
 "label":"YouTube: Court TV",
 "kind":"youtube",
 "ok":true,
-"items":1,
+"items":0,
 "error":null
 },
 {
@@ -146,7 +146,7 @@
 "kind":"reddit",
 "ok":false,
 "items":0,
-"error":"fetch failed: HTTP Error 404: Not Found"
+"error":"fetch failed: HTTP Error 429: Too Many Requests"
 },
 {
 "id":"reddit-sub2",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-25T14:26:05Z",
-"added":4,
-"failed_sources":2
-},
 {
 "at":"2026-10-25T18:26:46Z",
 "added":2,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-19T13:20:20Z",
 "added":0,
+"failed_sources":3
+},
+{
+"at":"2026-12-19T18:31:16Z",
+"added":4,
 "failed_sources":3
 }
 ]
