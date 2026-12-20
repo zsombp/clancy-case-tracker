@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-20T06:31:52Z",
-"runs":438,
+"generated":"2026-12-20T13:29:21Z",
+"runs":439,
 "added":{
-"articles":3,
+"articles":4,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6188,
+"articles":6192,
 "videos":380,
 "discussion":1500
 },
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":99,
+"items":100,
 "error":null
 },
 {
@@ -41,7 +41,7 @@
 "label":"Google News: Clancy postpartum",
 "kind":"gnews",
 "ok":true,
-"items":97,
+"items":98,
 "error":null
 },
 {
@@ -57,7 +57,7 @@
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
 "ok":true,
-"items":1,
+"items":2,
 "error":null
 },
 {
@@ -72,9 +72,9 @@
 "id":"yt-wcvb",
 "label":"YouTube: WCVB",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-cbsboston",
@@ -146,7 +146,7 @@
 "kind":"reddit",
 "ok":false,
 "items":0,
-"error":"fetch failed: HTTP Error 429: Too Many Requests"
+"error":"fetch failed: HTTP Error 404: Not Found"
 },
 {
 "id":"reddit-sub2",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-26T06:22:46Z",
-"added":3,
-"failed_sources":10
-},
 {
 "at":"2026-10-26T14:22:04Z",
 "added":2,
@@ -997,6 +992,11 @@
 "at":"2026-12-20T06:31:52Z",
 "added":3,
 "failed_sources":4
+},
+{
+"at":"2026-12-20T13:29:21Z",
+"added":4,
+"failed_sources":3
 }
 ]
 }
