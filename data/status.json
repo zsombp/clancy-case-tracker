@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-20T01:08:31Z",
-"runs":437,
+"generated":"2026-12-20T06:31:52Z",
+"runs":438,
 "added":{
-"articles":4,
+"articles":3,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6185,
+"articles":6188,
 "videos":380,
 "discussion":1500
 },
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":36,
+"items":35,
 "error":null
 },
 {
@@ -57,7 +57,7 @@
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
 "ok":true,
-"items":12,
+"items":1,
 "error":null
 },
 {
@@ -72,9 +72,9 @@
 "id":"yt-wcvb",
 "label":"YouTube: WCVB",
 "kind":"youtube",
-"ok":true,
+"ok":false,
 "items":0,
-"error":null
+"error":"fetch failed: HTTP Error 503: Service Unavailable"
 },
 {
 "id":"yt-cbsboston",
@@ -138,7 +138,7 @@
 "kind":"reddit",
 "ok":false,
 "items":0,
-"error":"fetch failed: HTTP Error 404: Not Found"
+"error":"fetch failed: HTTP Error 429: Too Many Requests"
 },
 {
 "id":"reddit-sub1",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-26T00:28:03Z",
-"added":4,
-"failed_sources":9
-},
 {
 "at":"2026-10-26T06:22:46Z",
 "added":3,
@@ -997,6 +992,11 @@
 "at":"2026-12-20T01:08:31Z",
 "added":4,
 "failed_sources":3
+},
+{
+"at":"2026-12-20T06:31:52Z",
+"added":3,
+"failed_sources":4
 }
 ]
 }
