@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-22T09:04:05Z",
-"runs":446,
+"generated":"2026-12-22T16:55:14Z",
+"runs":447,
 "added":{
-"articles":3,
+"articles":6,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6220,
+"articles":6226,
 "videos":381,
 "discussion":1500
 },
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":100,
+"items":101,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-28T05:53:00Z",
-"added":3,
-"failed_sources":10
-},
 {
 "at":"2026-10-28T13:05:27Z",
 "added":12,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-22T09:04:05Z",
 "added":3,
+"failed_sources":3
+},
+{
+"at":"2026-12-22T16:55:14Z",
+"added":6,
 "failed_sources":3
 }
 ]
