@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-23T02:31:27Z",
-"runs":449,
+"generated":"2026-12-23T10:18:58Z",
+"runs":450,
 "added":{
-"articles":7,
-"videos":2,
+"articles":8,
+"videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6238,
+"articles":6246,
 "videos":383,
 "discussion":1500
 },
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":36,
+"items":35,
 "error":null
 },
 {
@@ -64,16 +64,16 @@
 "id":"bing-duxbury",
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
-"ok":false,
-"items":0,
-"error":"not well-formed (invalid token): line 1, column 41"
+"ok":true,
+"items":9,
+"error":null
 },
 {
 "id":"yt-wcvb",
 "label":"YouTube: WCVB",
 "kind":"youtube",
 "ok":true,
-"items":1,
+"items":0,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-28T23:18:29Z",
-"added":39,
-"failed_sources":10
-},
 {
 "at":"2026-10-29T02:33:48Z",
 "added":14,
@@ -997,6 +992,11 @@
 "at":"2026-12-23T02:31:27Z",
 "added":9,
 "failed_sources":4
+},
+{
+"at":"2026-12-23T10:18:58Z",
+"added":8,
+"failed_sources":3
 }
 ]
 }
