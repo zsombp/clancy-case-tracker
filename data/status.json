@@ -1,14 +1,14 @@
 {
-"generated":"2026-12-22T22:06:28Z",
-"runs":448,
+"generated":"2026-12-23T02:31:27Z",
+"runs":449,
 "added":{
-"articles":5,
-"videos":0,
+"articles":7,
+"videos":2,
 "discussion":0
 },
 "totals":{
-"articles":6231,
-"videos":381,
+"articles":6238,
+"videos":383,
 "discussion":1500
 },
 "sources":[
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":100,
+"items":101,
 "error":null
 },
 {
@@ -49,31 +49,31 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":46,
+"items":47,
 "error":null
 },
 {
 "id":"bing-name",
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
-"ok":false,
-"items":0,
-"error":"not well-formed (invalid token): line 1, column 41"
+"ok":true,
+"items":12,
+"error":null
 },
 {
 "id":"bing-duxbury",
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
-"ok":true,
-"items":8,
-"error":null
+"ok":false,
+"items":0,
+"error":"not well-formed (invalid token): line 1, column 41"
 },
 {
 "id":"yt-wcvb",
 "label":"YouTube: WCVB",
 "kind":"youtube",
 "ok":true,
-"items":0,
+"items":1,
 "error":null
 },
 {
@@ -89,7 +89,7 @@
 "label":"YouTube: NBC10 Boston",
 "kind":"youtube",
 "ok":true,
-"items":0,
+"items":1,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-28T18:54:06Z",
-"added":16,
-"failed_sources":2
-},
 {
 "at":"2026-10-28T23:18:29Z",
 "added":39,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-22T22:06:28Z",
 "added":5,
+"failed_sources":4
+},
+{
+"at":"2026-12-23T02:31:27Z",
+"added":9,
 "failed_sources":4
 }
 ]
