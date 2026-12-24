@@ -1,14 +1,14 @@
 {
-"generated":"2026-12-24T03:25:30Z",
-"runs":453,
+"generated":"2026-12-24T11:38:35Z",
+"runs":454,
 "added":{
-"articles":17,
-"videos":0,
+"articles":15,
+"videos":2,
 "discussion":0
 },
 "totals":{
-"articles":6290,
-"videos":384,
+"articles":6305,
+"videos":386,
 "discussion":1500
 },
 "sources":[
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":92,
+"items":98,
 "error":null
 },
 {
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":36,
+"items":34,
 "error":null
 },
 {
@@ -65,32 +65,32 @@
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
 "ok":true,
-"items":10,
+"items":12,
 "error":null
 },
 {
 "id":"yt-wcvb",
 "label":"YouTube: WCVB",
 "kind":"youtube",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":1,
+"error":null
 },
 {
 "id":"yt-cbsboston",
 "label":"YouTube: CBS Boston / WBZ",
 "kind":"youtube",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":1,
+"error":null
 },
 {
 "id":"yt-nbc10",
 "label":"YouTube: NBC10 Boston",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-boston25",
@@ -104,25 +104,25 @@
 "id":"yt-courttv",
 "label":"YouTube: Court TV",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-lawcrime",
 "label":"YouTube: Law&Crime",
 "kind":"youtube",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":1,
+"error":null
 },
 {
 "id":"yt-wbur",
 "label":"YouTube: WBUR",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-nbcnews",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-29T21:51:04Z",
-"added":30,
-"failed_sources":1
-},
 {
 "at":"2026-10-30T02:01:46Z",
 "added":10,
@@ -997,6 +992,11 @@
 "at":"2026-12-24T03:25:30Z",
 "added":17,
 "failed_sources":9
+},
+{
+"at":"2026-12-24T11:38:35Z",
+"added":17,
+"failed_sources":3
 }
 ]
 }
