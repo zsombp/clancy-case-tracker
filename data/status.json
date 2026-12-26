@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-25T20:36:49Z",
-"runs":459,
+"generated":"2026-12-26T01:16:38Z",
+"runs":460,
 "added":{
 "articles":1,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6342,
+"articles":6343,
 "videos":387,
 "discussion":1500
 },
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":36,
+"items":35,
 "error":null
 },
 {
@@ -65,7 +65,7 @@
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
 "ok":true,
-"items":8,
+"items":9,
 "error":null
 },
 {
@@ -89,7 +89,7 @@
 "label":"YouTube: NBC10 Boston",
 "kind":"youtube",
 "ok":true,
-"items":1,
+"items":0,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-10-31T07:03:42Z",
-"added":11,
-"failed_sources":2
-},
 {
 "at":"2026-10-31T13:42:06Z",
 "added":6,
@@ -995,6 +990,11 @@
 },
 {
 "at":"2026-12-25T20:36:49Z",
+"added":1,
+"failed_sources":3
+},
+{
+"at":"2026-12-26T01:16:38Z",
 "added":1,
 "failed_sources":3
 }
