@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-27T13:30:40Z",
-"runs":466,
+"generated":"2026-12-27T18:55:23Z",
+"runs":467,
 "added":{
-"articles":3,
+"articles":4,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6352,
+"articles":6356,
 "videos":387,
 "discussion":1500
 },
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":38,
+"items":36,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":37,
+"items":38,
 "error":null
 },
 {
@@ -65,7 +65,7 @@
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
 "ok":true,
-"items":7,
+"items":9,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-11-01T21:13:52Z",
-"added":13,
-"failed_sources":3
-},
 {
 "at":"2026-11-02T00:52:38Z",
 "added":6,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-27T13:30:40Z",
 "added":3,
+"failed_sources":3
+},
+{
+"at":"2026-12-27T18:55:23Z",
+"added":4,
 "failed_sources":3
 }
 ]
