@@ -1,14 +1,14 @@
 {
-"generated":"2026-12-28T11:45:13Z",
-"runs":470,
+"generated":"2026-12-28T22:37:07Z",
+"runs":471,
 "added":{
-"articles":3,
-"videos":0,
+"articles":38,
+"videos":1,
 "discussion":0
 },
 "totals":{
-"articles":6360,
-"videos":387,
+"articles":6398,
+"videos":388,
 "discussion":1500
 },
 "sources":[
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":37,
+"items":35,
 "error":null
 },
 {
@@ -41,7 +41,7 @@
 "label":"Google News: Clancy postpartum",
 "kind":"gnews",
 "ok":true,
-"items":98,
+"items":97,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":37,
+"items":39,
 "error":null
 },
 {
@@ -57,7 +57,7 @@
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
 "ok":true,
-"items":2,
+"items":12,
 "error":null
 },
 {
@@ -73,7 +73,7 @@
 "label":"YouTube: WCVB",
 "kind":"youtube",
 "ok":true,
-"items":0,
+"items":1,
 "error":null
 },
 {
@@ -154,15 +154,10 @@
 "kind":"reddit",
 "ok":false,
 "items":0,
-"error":"fetch failed: HTTP Error 429: Too Many Requests"
+"error":"fetch failed: HTTP Error 404: Not Found"
 }
 ],
 "history":[
-{
-"at":"2026-11-03T01:39:54Z",
-"added":98,
-"failed_sources":9
-},
 {
 "at":"2026-11-03T09:39:27Z",
 "added":52,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-28T11:45:13Z",
 "added":3,
+"failed_sources":3
+},
+{
+"at":"2026-12-28T22:37:07Z",
+"added":39,
 "failed_sources":3
 }
 ]
