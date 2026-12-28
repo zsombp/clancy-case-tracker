@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-28T02:54:56Z",
-"runs":469,
+"generated":"2026-12-28T11:45:13Z",
+"runs":470,
 "added":{
-"articles":0,
+"articles":3,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6357,
+"articles":6360,
 "videos":387,
 "discussion":1500
 },
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":35,
+"items":37,
 "error":null
 },
 {
@@ -65,16 +65,16 @@
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
 "ok":true,
-"items":6,
+"items":10,
 "error":null
 },
 {
 "id":"yt-wcvb",
 "label":"YouTube: WCVB",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-cbsboston",
@@ -88,17 +88,17 @@
 "id":"yt-nbc10",
 "label":"YouTube: NBC10 Boston",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-boston25",
 "label":"YouTube: Boston 25",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-courttv",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-11-02T18:29:03Z",
-"added":130,
-"failed_sources":2
-},
 {
 "at":"2026-11-03T01:39:54Z",
 "added":98,
@@ -997,6 +992,11 @@
 "at":"2026-12-28T02:54:56Z",
 "added":0,
 "failed_sources":6
+},
+{
+"at":"2026-12-28T11:45:13Z",
+"added":3,
+"failed_sources":3
 }
 ]
 }
