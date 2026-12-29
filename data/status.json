@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-29T13:38:50Z",
-"runs":473,
+"generated":"2026-12-29T21:16:34Z",
+"runs":474,
 "added":{
-"articles":10,
-"videos":1,
+"articles":17,
+"videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6421,
+"articles":6438,
 "videos":389,
 "discussion":1500
 },
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":93,
+"items":92,
 "error":null
 },
 {
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":35,
+"items":36,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":39,
+"items":41,
 "error":null
 },
 {
@@ -57,7 +57,7 @@
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
 "ok":true,
-"items":12,
+"items":2,
 "error":null
 },
 {
@@ -105,7 +105,7 @@
 "label":"YouTube: Court TV",
 "kind":"youtube",
 "ok":true,
-"items":1,
+"items":2,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-11-03T23:30:05Z",
-"added":29,
-"failed_sources":10
-},
 {
 "at":"2026-11-04T06:37:55Z",
 "added":15,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-29T13:38:50Z",
 "added":11,
+"failed_sources":3
+},
+{
+"at":"2026-12-29T21:16:34Z",
+"added":17,
 "failed_sources":3
 }
 ]
