@@ -1,14 +1,14 @@
 {
-"generated":"2026-12-29T04:42:56Z",
-"runs":472,
+"generated":"2026-12-29T13:38:50Z",
+"runs":473,
 "added":{
-"articles":13,
-"videos":0,
+"articles":10,
+"videos":1,
 "discussion":0
 },
 "totals":{
-"articles":6411,
-"videos":388,
+"articles":6421,
+"videos":389,
 "discussion":1500
 },
 "sources":[
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":92,
+"items":93,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":40,
+"items":39,
 "error":null
 },
 {
@@ -72,65 +72,65 @@
 "id":"yt-wcvb",
 "label":"YouTube: WCVB",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-cbsboston",
 "label":"YouTube: CBS Boston / WBZ",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-nbc10",
 "label":"YouTube: NBC10 Boston",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-boston25",
 "label":"YouTube: Boston 25",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-courttv",
 "label":"YouTube: Court TV",
 "kind":"youtube",
-"ok":false,
-"items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"ok":true,
+"items":1,
+"error":null
 },
 {
 "id":"yt-lawcrime",
 "label":"YouTube: Law&Crime",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-wbur",
 "label":"YouTube: WBUR",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"yt-nbcnews",
 "label":"YouTube: NBC News",
 "kind":"youtube",
-"ok":false,
+"ok":true,
 "items":0,
-"error":"fetch failed: HTTP Error 503: Service Unavailable"
+"error":null
 },
 {
 "id":"reddit-search",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-11-03T17:53:52Z",
-"added":34,
-"failed_sources":2
-},
 {
 "at":"2026-11-03T23:30:05Z",
 "added":29,
@@ -997,6 +992,11 @@
 "at":"2026-12-29T04:42:56Z",
 "added":13,
 "failed_sources":11
+},
+{
+"at":"2026-12-29T13:38:50Z",
+"added":11,
+"failed_sources":3
 }
 ]
 }
