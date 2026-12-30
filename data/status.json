@@ -1,14 +1,14 @@
 {
-"generated":"2026-12-29T21:16:34Z",
-"runs":474,
+"generated":"2026-12-30T01:57:42Z",
+"runs":475,
 "added":{
-"articles":17,
-"videos":0,
+"articles":18,
+"videos":1,
 "discussion":0
 },
 "totals":{
-"articles":6438,
-"videos":389,
+"articles":6456,
+"videos":390,
 "discussion":1500
 },
 "sources":[
@@ -17,7 +17,7 @@
 "label":"Google News: \"Lindsay Clancy\"",
 "kind":"gnews",
 "ok":true,
-"items":92,
+"items":100,
 "error":null
 },
 {
@@ -33,7 +33,7 @@
 "label":"Google News: Clancy trial Brockton",
 "kind":"gnews",
 "ok":true,
-"items":36,
+"items":35,
 "error":null
 },
 {
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":41,
+"items":42,
 "error":null
 },
 {
@@ -57,7 +57,7 @@
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
 "ok":true,
-"items":2,
+"items":12,
 "error":null
 },
 {
@@ -65,7 +65,7 @@
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
 "ok":true,
-"items":10,
+"items":9,
 "error":null
 },
 {
@@ -113,7 +113,7 @@
 "label":"YouTube: Law&Crime",
 "kind":"youtube",
 "ok":true,
-"items":0,
+"items":1,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-11-04T06:37:55Z",
-"added":15,
-"failed_sources":10
-},
 {
 "at":"2026-11-04T15:29:50Z",
 "added":16,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-29T21:16:34Z",
 "added":17,
+"failed_sources":3
+},
+{
+"at":"2026-12-30T01:57:42Z",
+"added":19,
 "failed_sources":3
 }
 ]
