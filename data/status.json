@@ -1,13 +1,13 @@
 {
-"generated":"2027-01-01T02:49:02Z",
-"runs":482,
+"generated":"2027-01-01T11:17:59Z",
+"runs":483,
 "added":{
-"articles":5,
+"articles":2,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6711,
+"articles":6713,
 "videos":410,
 "discussion":1500
 },
@@ -49,24 +49,24 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":55,
+"items":56,
 "error":null
 },
 {
 "id":"bing-name",
 "label":"Bing News: \"Lindsay Clancy\"",
 "kind":"bing",
-"ok":true,
-"items":12,
-"error":null
+"ok":false,
+"items":0,
+"error":"not well-formed (invalid token): line 1, column 41"
 },
 {
 "id":"bing-duxbury",
 "label":"Bing News: Clancy Duxbury",
 "kind":"bing",
-"ok":true,
-"items":12,
-"error":null
+"ok":false,
+"items":0,
+"error":"not well-formed (invalid token): line 1, column 41"
 },
 {
 "id":"yt-wcvb",
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-11-06T15:58:41Z",
-"added":4,
-"failed_sources":2
-},
 {
 "at":"2026-11-06T21:34:05Z",
 "added":8,
@@ -997,6 +992,11 @@
 "at":"2027-01-01T02:49:02Z",
 "added":5,
 "failed_sources":3
+},
+{
+"at":"2027-01-01T11:17:59Z",
+"added":2,
+"failed_sources":5
 }
 ]
 }
