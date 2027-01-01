@@ -1,13 +1,13 @@
 {
-"generated":"2026-12-31T21:54:58Z",
-"runs":481,
+"generated":"2027-01-01T02:49:02Z",
+"runs":482,
 "added":{
-"articles":17,
+"articles":5,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6706,
+"articles":6711,
 "videos":410,
 "discussion":1500
 },
@@ -49,7 +49,7 @@
 "label":"Google News: Clancy SJC appeal",
 "kind":"gnews",
 "ok":true,
-"items":56,
+"items":55,
 "error":null
 },
 {
@@ -89,7 +89,7 @@
 "label":"YouTube: NBC10 Boston",
 "kind":"youtube",
 "ok":true,
-"items":1,
+"items":0,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-11-06T08:00:04Z",
-"added":8,
-"failed_sources":9
-},
 {
 "at":"2026-11-06T15:58:41Z",
 "added":4,
@@ -996,6 +991,11 @@
 {
 "at":"2026-12-31T21:54:58Z",
 "added":17,
+"failed_sources":3
+},
+{
+"at":"2027-01-01T02:49:02Z",
+"added":5,
 "failed_sources":3
 }
 ]
