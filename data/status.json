@@ -1,13 +1,13 @@
 {
-"generated":"2027-01-01T19:57:56Z",
-"runs":484,
+"generated":"2027-01-02T01:14:54Z",
+"runs":485,
 "added":{
-"articles":9,
+"articles":8,
 "videos":0,
 "discussion":0
 },
 "totals":{
-"articles":6722,
+"articles":6730,
 "videos":410,
 "discussion":1500
 },
@@ -105,7 +105,7 @@
 "label":"YouTube: Court TV",
 "kind":"youtube",
 "ok":true,
-"items":5,
+"items":2,
 "error":null
 },
 {
@@ -113,7 +113,7 @@
 "label":"YouTube: Law&Crime",
 "kind":"youtube",
 "ok":true,
-"items":2,
+"items":1,
 "error":null
 },
 {
@@ -158,11 +158,6 @@
 }
 ],
 "history":[
-{
-"at":"2026-11-07T02:00:46Z",
-"added":4,
-"failed_sources":10
-},
 {
 "at":"2026-11-07T08:52:40Z",
 "added":8,
@@ -996,6 +991,11 @@
 {
 "at":"2027-01-01T19:57:56Z",
 "added":9,
+"failed_sources":3
+},
+{
+"at":"2027-01-02T01:14:54Z",
+"added":8,
 "failed_sources":3
 }
 ]
